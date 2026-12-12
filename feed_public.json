@@ -1,690 +1,10 @@
 {
-  "maj": "2026-12-11T07:25:24Z",
+  "maj": "2026-12-12T02:02:45Z",
   "sante": {
-    "oit_ungm_rss": "OK (200, 182 avis lus)"
+    "oit_ungm_rss": "OK (200, 157 avis lus)"
   },
-  "total_actifs": 159,
+  "total_actifs": 141,
   "items": [
-    {
-      "fp": "oit-ilo|UNGM-321928|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "321928",
-      "ref": "UNGM-321928",
-      "t": "Entretien au 25,000 Km - véhicule 402MD061",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/321928",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "bb163f91dc12",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-03T01:26:40Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-323176|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "323176",
-      "ref": "rfx_14330_ROAF",
-      "t": "Provision of Messenger Services",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/323176",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-11-20",
-      "h": "7a64e5ebdc78",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-11-22T17:53:24Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-323209|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "323209",
-      "ref": "UNGM-323209",
-      "t": "Internet services for the ILO Office in Sarajevo",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/323209",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "3bc73ef7b267",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-11-22T17:53:24Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-323251|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "323251",
-      "ref": "rfx_14811_ROLAC",
-      "t": "RFQ/447/2026/MUM/ROLAC Service de nettoyage pour un bureau a Caracol",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/323251",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-11-20",
-      "h": "5551c494b6f8",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-11-22T17:53:24Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-323736|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "323736",
-      "ref": "rfx_14888_ROLAC",
-      "t": "RFQ/466/2026/MUM/ROLAC PROVISION OF INTERNET SERVICES TO ILO OFFICE IN CARACOL, HAITI",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/323736",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-11-25",
-      "h": "6c21e2778056",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-11-26T01:25:29Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-323798|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "323798",
-      "ref": "rfx_15004_ROAP",
-      "t": "OSH-Request for Quotation: Production of 4 Human Impact Video Stories",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/323798",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-11-26",
-      "h": "b6c370389fcb",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-11-26T11:46:11Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-323861|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "323861",
-      "ref": "UKR/24/02/SWE/02-2026",
-      "t": "Piloting of work-based and/or employer-supported childcare solutions in seven oblasts of Ukraine",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/323861",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-11-26",
-      "h": "41df6256714d",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-11-27T15:56:28Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-323979|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "323979",
-      "ref": "rfx_14908_Europe",
-      "t": "Request for quotation, electricity supply ILO Rome 2027",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/323979",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-11-27",
-      "h": "99666d8093bb",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-11-27T15:56:28Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324332|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324332",
-      "ref": "rfx_15133_HQ",
-      "t": "Call for Services - Improving viability and value of inclusive insurance",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324332",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-01",
-      "h": "26a1503a95c0",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-02T00:53:34Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324348|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324348",
-      "ref": "rfx_15147_HQ",
-      "t": "Call for External Collaborator - provide technical and methodological support to the ILO COOP/SSE Unit in coordinating national assessments of cooperative statistics conducted by experts from 5 countries.",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324348",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-01",
-      "h": "e0cb5fecadf6",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-02T00:53:34Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324350|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324350",
-      "ref": "UNGM-324350",
-      "t": "Préparation + Passage visite technique du véhicule 402MD52",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324350",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "1afc60971d4a",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-02T00:53:34Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324482|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324482",
-      "ref": "rfx_15106_ROAF",
-      "t": "rfx_15106_ROAF-Call for External Collaborator – Graphic Designer/Multimedia Specialist to develop the ACCEL Africa mid-term results book and video",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324482",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-02",
-      "h": "332b3e4ecb4b",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-03T01:26:40Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324630|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324630",
-      "ref": "rfx_15189_HQ",
-      "t": "Call for External Collaborator – RFQ: Individual service provider required for video production and editing assignment for the Global Accelerator",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324630",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-03",
-      "h": "d0422d235a53",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-04T03:48:40Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324704|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324704",
-      "ref": "UNGM-324704",
-      "t": "RFQ/481/2026/MEQ/ROLAC Contratación del servicio de abono de telefonía móvil para dos líneas de la OIT en Argentina, con conservación de la numeración existente",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324704",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "82ddd916594d",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-04T03:48:40Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324768|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324768",
-      "ref": "rfx_14500_HQ",
-      "t": "Call for External Collaboration Map and analyse foundations, private-sector actors and the broader philanthropic sector!",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324768",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-04",
-      "h": "669bbf8366d6",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-04T14:10:57Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324827|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324827",
-      "ref": "UNGM-324827",
-      "t": "WAV/359/2026/MEQ/ROLAC Adenda a la PO40555490 contratación para la prestación del servicio de telefonía a través de un acceso a la red de telefonía pública nacional mediante un enlace troncal IP, incorporando el servicio ATD (Acceso Troncal Dedicado)",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324827",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "315146513d03",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-04T22:16:18Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324830|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324830",
-      "ref": "UNGM-324830",
-      "t": "Call for External Collaborator –Consultancy to establish the Baseline for the project GLO/26/14/EUR “Improving Safety and Health in Brazil and Mexico´s Agricultural Supply Chains: A Vision Zero Fund project”",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324830",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "98690a6b6865",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-04T22:16:18Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324867|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324867",
-      "ref": "UNGM-324867",
-      "t": "Mini Competition - Travel Services - ROAS - GFTU meeting - Geneva | Damascus | Geneva",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324867",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "a5fce7a9a1b5",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-06T14:59:59Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324886|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324886",
-      "ref": "rfx_15242_ROAP",
-      "t": "Call for External Collaborator – System and Maintenance Support, ILO Better Factories Cambodia",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324886",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-07",
-      "h": "4f4ff95dd651",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-07T05:40:03Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324888|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324888",
-      "ref": "rfx_15293_ROAP",
-      "t": "Request for Quotation-Supply and Delivery of One Computer Monitor for the IRIS Project in Phnom Penh, Cambodia",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324888",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-07",
-      "h": "d33b532fd450",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-07T05:40:03Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324901|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324901",
-      "ref": "UNGM-324901",
-      "t": "Request for Quotation: Interpretation services for upcoming project events",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324901",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "6235822352ee",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-07T18:05:55Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324915|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "324915",
-      "ref": "UNGM-324915",
-      "t": "WAV/379/2026/JUG/HQ - PRODOC - Purchase of annual licences for iThenticate software",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/324915",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "72334dd47dd4",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-07T18:05:55Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325020|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325020",
-      "ref": "UNGM-325020",
-      "t": "Excolls - Low Value - Evaluación final Proincluye Perú",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325020",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "17b399d4ae9b",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-08T06:57:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325045|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325045",
-      "ref": "rfx_15241_ROAF",
-      "t": "Achat de mobiliers de bureau – Projet Better Work OIT",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325045",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-08",
-      "h": "a216a4b3f7f9",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-08T06:57:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325059|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325059",
-      "ref": "UNGM-325059",
-      "t": "Provision of Domestic Postal Services",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325059",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "51d00e11fb43",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325079|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325079",
-      "ref": "UNGM-325079",
-      "t": "WAV/410/2026/ALG/HQ - DCOMM/STRATCOM - FLOURISH 2027 Subscription renewal",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325079",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "578f62e1f3dc",
-      "last_seen": "2026-12-09T08:58:01Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325107|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325107",
-      "ref": "UNGM-325107",
-      "t": "REPUBLISHED : Supply of Office Headsets and Ergonomic Chair",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325107",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "d9042319fb87",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325125|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325125",
-      "ref": "UNGM-325125",
-      "t": "WAV/406/2026/VEB/HQ - SUPPORT/MAIL - Taxiphone Genève SA - Taxi Services and Taxi Credit Cards for Official ILO Transportation",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325125",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "93718a0f96fa",
-      "last_seen": "2026-12-10T12:43:51Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325143|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325143",
-      "ref": "UNGM-325143",
-      "t": "WAV/396/2026/VEB/HQ - SUPPORT/MAIL - 2A Security S.A. - IATA Dangerous Goods Training and Certification",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325143",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "ffb107735b06",
-      "last_seen": "2026-12-10T12:43:51Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325154|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325154",
-      "ref": "UNGM-325154",
-      "t": "Fourniture de l'internet à la résidence de la RD via la fibre optique",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325154",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "e26d7116f473",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325168|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325168",
-      "ref": "UNGM-325168",
-      "t": "Diseño, diagramación y maquetación de dos boletines y una guía sobre salarios digitales",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325168",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "cd37a2be242f",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325209|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325209",
-      "ref": "rfx_14747_ROAF",
-      "t": "Graphic designing for the Assessment of MSMEs Barriers to Social Protection Registration (Lusaka Based).",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325209",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-09",
-      "h": "c7e3905ea59d",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-09T08:58:01Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325256|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325256",
-      "ref": "UNGM-325256",
-      "t": "WAV/417/2026/GUP/HQ - PRODOC - DISK'AD - Publish one",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325256",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "1445845e3c7c",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-09T23:55:56Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325306|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325306",
-      "ref": "UNGM-325306",
-      "t": "WAV/398/2026/VEB/HQ - SUPPORT/MAIL - LARAG SA - Maintenance and servicing of ILO official Mercedes van",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325306",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "6d379729ea8a",
-      "last_seen": "2026-12-10T12:43:51Z",
-      "first_seen": "2026-12-09T23:55:56Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325341|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325341",
-      "ref": "UNGM-325341",
-      "t": "Flight request for Jigjiga mission",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325341",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "517ad3021164",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-10T12:43:51Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325350|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325350",
-      "ref": "rfx_15452_ROAP",
-      "t": "Light RfQ - Photography and Videography Services for the HealthWISE Community of Practice Event",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325350",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-10",
-      "h": "abba31a0117a",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-10T12:43:51Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325357|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325357",
-      "ref": "rfx_15441_ROAF",
-      "t": "Provision of Conference facilities from 17th to the 18th December 2026 in Siavonga, Zambia.",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325357",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-10",
-      "h": "ca016dccae59",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-10T12:43:51Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325359|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325359",
-      "ref": "rfx_15457_ROAP",
-      "t": "Car Rental Services from Islamabad Gujrat and Gujranwala",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325359",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-10",
-      "h": "0e8a17898605",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-10T12:43:51Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325401|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325401",
-      "ref": "rfx_15468_Europe",
-      "t": "Request for quotations: office heater, room of 30 m².",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325401",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-10",
-      "h": "323cb6e0c05b",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-10T12:43:51Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325433|2026-12-11",
-      "src": "oit_ungm",
-      "ungm": "325433",
-      "ref": "rfx_15015_HQ",
-      "t": "RFQ/470/2026/CEZ/HQ - SUPPORT/MAIL - VAUDOISE insurance - Collective accident",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-11",
-      "url": "https://www.ungm.org/Public/Notice/325433",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-10",
-      "h": "0433e23f2218",
-      "last_seen": "2026-12-11T07:25:24Z",
-      "first_seen": "2026-12-11T07:25:24Z"
-    },
     {
       "fp": "oit-ilo|UNGM-324856|2026-12-12",
       "src": "oit_ungm",
@@ -699,8 +19,25 @@
       "flash": "1",
       "pub": "2026-12-05",
       "h": "2019dfaa59c6",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-05T15:00:00Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325525|2026-12-12",
+      "src": "oit_ungm",
+      "ungm": "325525",
+      "ref": "UNGM-325525",
+      "t": "Diagnostic et réparation du véhicule Projet 402 MD 56 + Préparation et passage de visite technique",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-12",
+      "url": "https://www.ungm.org/Public/Notice/325525",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "f5e6034b8920",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-322672|2026-12-13",
@@ -716,7 +53,7 @@
       "flash": "1",
       "pub": "2026-11-16",
       "h": "0d6d4ce5b085",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -733,7 +70,7 @@
       "flash": "1",
       "pub": "2026-11-24",
       "h": "21d3c62e3a94",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-24T19:51:07Z"
     },
     {
@@ -750,7 +87,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "ee6916628223",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -767,7 +104,7 @@
       "flash": "0",
       "pub": "",
       "h": "d10282c59556",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -784,7 +121,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "b026da4de53b",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T06:57:44Z"
     },
     {
@@ -801,7 +138,7 @@
       "flash": "0",
       "pub": "",
       "h": "811bd5eb218d",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -818,7 +155,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "1bc23aa9cbd0",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -835,8 +172,42 @@
       "flash": "0",
       "pub": "",
       "h": "539115333e93",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325420|2026-12-13",
+      "src": "oit_ungm",
+      "ungm": "325420",
+      "ref": "rfx_15475_ROAF",
+      "t": "Révision véhicule de service 402 MD 058",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-13",
+      "url": "https://www.ungm.org/Public/Notice/325420",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-10",
+      "h": "57c64f1de087",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325500|2026-12-13",
+      "src": "oit_ungm",
+      "ungm": "325500",
+      "ref": "UNGM-325500",
+      "t": "Call for External Collaborator –Senior Economic Advisor to the Minister of Social Affairs – ENABLE, Phase 2",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-13",
+      "url": "https://www.ungm.org/Public/Notice/325500",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "ec420a2dc8e4",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-322662|2026-12-14",
@@ -852,7 +223,7 @@
       "flash": "0",
       "pub": "",
       "h": "4263151055e7",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -869,7 +240,7 @@
       "flash": "0",
       "pub": "",
       "h": "1b1bf32ebd96",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-23T11:38:15Z"
     },
     {
@@ -886,7 +257,7 @@
       "flash": "1",
       "pub": "2026-11-26",
       "h": "060269191286",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-26T11:46:11Z"
     },
     {
@@ -903,7 +274,7 @@
       "flash": "1",
       "pub": "2026-11-27",
       "h": "f3cc56fce57a",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-27T15:56:28Z"
     },
     {
@@ -920,7 +291,7 @@
       "flash": "0",
       "pub": "",
       "h": "72b2a2342a87",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -937,7 +308,7 @@
       "flash": "0",
       "pub": "",
       "h": "3a5167625fe4",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -954,7 +325,7 @@
       "flash": "0",
       "pub": "",
       "h": "e665fa961362",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T03:48:40Z"
     },
     {
@@ -971,7 +342,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "fc78cff0e200",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T22:16:18Z"
     },
     {
@@ -988,7 +359,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "28e9e33419c1",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T22:16:18Z"
     },
     {
@@ -1005,7 +376,7 @@
       "flash": "0",
       "pub": "",
       "h": "892eb70b78d2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T22:16:18Z"
     },
     {
@@ -1022,7 +393,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "7d5f36700adb",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T22:16:18Z"
     },
     {
@@ -1039,7 +410,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "2e2c71bae46c",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -1056,7 +427,7 @@
       "flash": "0",
       "pub": "",
       "h": "de9f006ecf19",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -1073,7 +444,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "4bf643d045d2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -1090,7 +461,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "8aa8ae0009d7",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T06:57:44Z"
     },
     {
@@ -1107,7 +478,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "9371cc9965f7",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T06:57:44Z"
     },
     {
@@ -1124,7 +495,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "63b2f6e60d67",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1141,7 +512,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "e84201db67a2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1158,7 +529,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "ae47df33b6a7",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1175,7 +546,7 @@
       "flash": "0",
       "pub": "",
       "h": "0aa9d2fba5fc",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1192,7 +563,7 @@
       "flash": "0",
       "pub": "",
       "h": "1f947cafcd53",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1209,7 +580,7 @@
       "flash": "0",
       "pub": "",
       "h": "d5fc43d92e0e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1226,7 +597,7 @@
       "flash": "0",
       "pub": "",
       "h": "e89db7f11a6f",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1243,7 +614,7 @@
       "flash": "0",
       "pub": "",
       "h": "72ea365d07c2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -1260,7 +631,7 @@
       "flash": "0",
       "pub": "",
       "h": "2ab2acfd0841",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -1277,7 +648,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "b7a88c962b1f",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -1294,7 +665,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "e6a2d563f482",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -1311,7 +682,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "b84765c575a8",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -1328,7 +699,7 @@
       "flash": "0",
       "pub": "",
       "h": "f542cec2038a",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -1345,8 +716,110 @@
       "flash": "0",
       "pub": "",
       "h": "16737d023ed6",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325401|2026-12-14",
+      "src": "oit_ungm",
+      "ungm": "325401",
+      "ref": "rfx_15468_Europe",
+      "t": "Request for quotations: office heater, room of 30 m².",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-14",
+      "url": "https://www.ungm.org/Public/Notice/325401",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-10",
+      "h": "da6928aa4415",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-10T12:43:51Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325487|2026-12-14",
+      "src": "oit_ungm",
+      "ungm": "325487",
+      "ref": "UNGM-325487",
+      "t": "Civil liabilty insurance - 2027",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-14",
+      "url": "https://www.ungm.org/Public/Notice/325487",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "34220b343aab",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325491|2026-12-14",
+      "src": "oit_ungm",
+      "ungm": "325491",
+      "ref": "UNGM-325491",
+      "t": "ILO-Brussels - Fire Insurance 2027",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-14",
+      "url": "https://www.ungm.org/Public/Notice/325491",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "bb2eadac5278",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325507|2026-12-14",
+      "src": "oit_ungm",
+      "ungm": "325507",
+      "ref": "UNGM-325507",
+      "t": "WAV/412/2026/RYM/ROAF - Extend the current UN Security LTA - DAK GARDIENNAGE",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-14",
+      "url": "https://www.ungm.org/Public/Notice/325507",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "5ea694907fa2",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325508|2026-12-14",
+      "src": "oit_ungm",
+      "ungm": "325508",
+      "ref": "UNGM-325508",
+      "t": "WAV/413/2026/GNC/HQ_G4S",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-14",
+      "url": "https://www.ungm.org/Public/Notice/325508",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "f71f8eb87006",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325517|2026-12-14",
+      "src": "oit_ungm",
+      "ungm": "325517",
+      "ref": "UNGM-325517",
+      "t": "Call for External Collaborator – Technical Consultant for the Follow-up of Economic empowerment and Revolving Fund Activities under the Project",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-14",
+      "url": "https://www.ungm.org/Public/Notice/325517",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "c1b67c4ef3ab",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-323625|2026-12-15",
@@ -1362,7 +835,7 @@
       "flash": "1",
       "pub": "2026-11-25",
       "h": "8fe188eb1918",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-25T16:37:29Z"
     },
     {
@@ -1379,7 +852,7 @@
       "flash": "1",
       "pub": "2026-11-26",
       "h": "094b4402ce33",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-26T11:46:11Z"
     },
     {
@@ -1396,7 +869,7 @@
       "flash": "1",
       "pub": "2026-11-28",
       "h": "b9d7083cbb62",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-28T11:14:32Z"
     },
     {
@@ -1413,7 +886,7 @@
       "flash": "1",
       "pub": "2026-12-01",
       "h": "76215b708b20",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -1430,7 +903,7 @@
       "flash": "0",
       "pub": "",
       "h": "6a6d2e68bde3",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -1447,7 +920,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "4c5aa3c7e82c",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -1464,7 +937,7 @@
       "flash": "0",
       "pub": "",
       "h": "68e18eed0a61",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -1481,7 +954,7 @@
       "flash": "0",
       "pub": "",
       "h": "3391d21bc751",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -1498,8 +971,25 @@
       "flash": "0",
       "pub": "",
       "h": "640525c04e2d",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325020|2026-12-15",
+      "src": "oit_ungm",
+      "ungm": "325020",
+      "ref": "UNGM-325020",
+      "t": "Excolls - Low Value - Evaluación final Proincluye Perú",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-15",
+      "url": "https://www.ungm.org/Public/Notice/325020",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "210bc82a13ec",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-08T06:57:44Z"
     },
     {
       "fp": "oit-ilo|UNGM-325053|2026-12-15",
@@ -1515,7 +1005,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "31500da9fcf6",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T06:57:44Z"
     },
     {
@@ -1532,7 +1022,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "8d7dc261faf9",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1549,7 +1039,7 @@
       "flash": "0",
       "pub": "",
       "h": "95f1741eef88",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1566,7 +1056,7 @@
       "flash": "0",
       "pub": "",
       "h": "815fd2b9a10c",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1583,7 +1073,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "5430398590fd",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -1600,7 +1090,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "64068b9dae9f",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -1617,7 +1107,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "9846c7bd2570",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -1634,7 +1124,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "7465461d93e2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -1651,7 +1141,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "b1620262a14c",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -1668,7 +1158,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "4c8a46c75ab0",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -1685,8 +1175,42 @@
       "flash": "0",
       "pub": "",
       "h": "296474a82f6a",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325505|2026-12-15",
+      "src": "oit_ungm",
+      "ungm": "325505",
+      "ref": "UNGM-325505",
+      "t": "Provision of Administrative Support Services",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-15",
+      "url": "https://www.ungm.org/Public/Notice/325505",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "39defaf1d437",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325557|2026-12-15",
+      "src": "oit_ungm",
+      "ungm": "325557",
+      "ref": "rfx_14648_ROLAC",
+      "t": "RFP/455/2026/DBR/ROLAC LTA for Travel Management Services",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-15",
+      "url": "https://www.ungm.org/Public/Notice/325557",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-11",
+      "h": "5479f9c52a62",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-322778|2026-12-16",
@@ -1702,7 +1226,7 @@
       "flash": "1",
       "pub": "2026-11-17",
       "h": "022868f560fc",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1719,7 +1243,7 @@
       "flash": "0",
       "pub": "",
       "h": "42ea16b65672",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T22:16:18Z"
     },
     {
@@ -1736,7 +1260,7 @@
       "flash": "1",
       "pub": "2026-12-05",
       "h": "76f841e0af2b",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-05T22:14:31Z"
     },
     {
@@ -1753,8 +1277,25 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "e20d2461667e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325045|2026-12-16",
+      "src": "oit_ungm",
+      "ungm": "325045",
+      "ref": "rfx_15241_ROAF",
+      "t": "Achat de mobiliers de bureau – Projet Better Work OIT",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-16",
+      "url": "https://www.ungm.org/Public/Notice/325045",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-07",
+      "h": "68854958f66d",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-08T06:57:44Z"
     },
     {
       "fp": "oit-ilo|UNGM-325194|2026-12-16",
@@ -1770,7 +1311,7 @@
       "flash": "0",
       "pub": "",
       "h": "b10328313199",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -1787,7 +1328,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "35f6cab95bad",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -1838,7 +1379,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "fa86c0a99135",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -1855,7 +1396,7 @@
       "flash": "0",
       "pub": "",
       "h": "5502f6421d39",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -1872,7 +1413,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "45457449a277",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -1889,7 +1430,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "15b82855c38a",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -1906,8 +1447,42 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "aa894490c1b3",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325488|2026-12-16",
+      "src": "oit_ungm",
+      "ungm": "325488",
+      "ref": "rfx_15408_ROAP",
+      "t": "Call for supplier - Provide logistics package for BWV Annual Planning Meeting in Ho Chi MInh city 0n 13-14 January 2027..",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-16",
+      "url": "https://www.ungm.org/Public/Notice/325488",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-11",
+      "h": "ea7706e5c26c",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325542|2026-12-16",
+      "src": "oit_ungm",
+      "ungm": "325542",
+      "ref": "rfx_15498_ROAF",
+      "t": " ILO External Collaboration Contract for DWCP Translation/Revision work",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-16",
+      "url": "https://www.ungm.org/Public/Notice/325542",
+      "ind": "1",
+      "flash": "1",
+      "pub": "2026-12-11",
+      "h": "c6f0643b6b08",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-321369|2026-12-17",
@@ -1923,7 +1498,7 @@
       "flash": "0",
       "pub": "",
       "h": "f6be68e334e2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1940,7 +1515,7 @@
       "flash": "1",
       "pub": "2026-11-16",
       "h": "4d702522b74e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1957,7 +1532,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "bf1e5ed40aee",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -1974,7 +1549,7 @@
       "flash": "1",
       "pub": "2026-12-03",
       "h": "478c1cbf0464",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T03:48:40Z"
     },
     {
@@ -1991,7 +1566,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "5c76ca13c718",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -2008,7 +1583,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "4a35728932c7",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2025,7 +1600,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "7d56c98e26b3",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2042,7 +1617,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "0f41103d974b",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2059,7 +1634,7 @@
       "flash": "0",
       "pub": "",
       "h": "a15ac128d708",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2076,7 +1651,7 @@
       "flash": "0",
       "pub": "",
       "h": "fb365bb44955",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2093,7 +1668,7 @@
       "flash": "1",
       "pub": "2026-11-23",
       "h": "cbbff31d3dec",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-23T23:12:29Z"
     },
     {
@@ -2110,7 +1685,7 @@
       "flash": "1",
       "pub": "2026-12-01",
       "h": "6862732e842f",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -2127,7 +1702,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "0d53b591ab99",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -2144,7 +1719,7 @@
       "flash": "0",
       "pub": "",
       "h": "e5d23b6ad39e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -2161,7 +1736,7 @@
       "flash": "0",
       "pub": "",
       "h": "5f6291fe60e0",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T22:16:18Z"
     },
     {
@@ -2178,7 +1753,7 @@
       "flash": "0",
       "pub": "",
       "h": "d3ec57bb6edc",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -2195,7 +1770,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "a6f4e7fadb07",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -2212,7 +1787,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "6b7bba3ac70c",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2229,8 +1804,25 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "205dc3dc213c",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325504|2026-12-18",
+      "src": "oit_ungm",
+      "ungm": "325504",
+      "ref": "rfx_15497_ROAP",
+      "t": "Request quotation for printing notebooks of TRIANGLE Partnerships",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-18",
+      "url": "https://www.ungm.org/Public/Notice/325504",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-11",
+      "h": "d4f10405563b",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-325255|2026-12-19",
@@ -2246,7 +1838,7 @@
       "flash": "0",
       "pub": "",
       "h": "790fbc2f3d57",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -2263,7 +1855,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "bad9c9fb4495",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -2280,7 +1872,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "2d340fa2f5d9",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -2297,7 +1889,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "3f67c7f369e8",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2314,7 +1906,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "b36cbcb24f06",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2331,7 +1923,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "2be5837e8ded",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2348,7 +1940,7 @@
       "flash": "0",
       "pub": "",
       "h": "16dd2875001b",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -2365,7 +1957,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "989285e12d49",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -2382,7 +1974,7 @@
       "flash": "0",
       "pub": "",
       "h": "32bc4cf8ebc7",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -2399,7 +1991,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "aef83a8278a4",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -2416,7 +2008,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "e01edaafba44",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -2433,8 +2025,42 @@
       "flash": "0",
       "pub": "",
       "h": "c489dc352921",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-09T23:55:56Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325492|2026-12-23",
+      "src": "oit_ungm",
+      "ungm": "325492",
+      "ref": "UNGM-325492",
+      "t": "Organization and Logistical Support for Three ILO Events in January-March 2027",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-23",
+      "url": "https://www.ungm.org/Public/Notice/325492",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "5519a1f41f7d",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325558|2026-12-23",
+      "src": "oit_ungm",
+      "ungm": "325558",
+      "ref": "UNGM-325558",
+      "t": "RFQ/490/2026/WAZ/ROAS_Consultancy Services for Survey, Assessment, Design, and Tender Documentation for the Rehabilitation of Al-Bireh municipality and public services building (Akkar Governorate, Lebanon, EIIP Phase VII)",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-23",
+      "url": "https://www.ungm.org/Public/Notice/325558",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "fd640cf4b3ae",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-325419|2026-12-24",
@@ -2450,8 +2076,25 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "76eea8fc4fc2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325515|2026-12-24",
+      "src": "oit_ungm",
+      "ungm": "325515",
+      "ref": "UNGM-325515",
+      "t": "Provision Of Full Day Conference Package Services for 100 participants from 18-23 January 2027 in Hauna, Honde Valley (6 Days)",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-24",
+      "url": "https://www.ungm.org/Public/Notice/325515",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "c61391e3bfc7",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-320514|2026-12-25",
@@ -2467,7 +2110,7 @@
       "flash": "1",
       "pub": "2026-10-30",
       "h": "000a9c1e2937",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2484,7 +2127,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "7d616c15b39d",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2501,7 +2144,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "95fd05989304",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2518,7 +2161,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "9d843087739b",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2535,7 +2178,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "f0bfbf7b926e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2552,7 +2195,7 @@
       "flash": "0",
       "pub": "",
       "h": "54ee5ab8864e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -2569,7 +2212,7 @@
       "flash": "0",
       "pub": "",
       "h": "82f5945c7c2a",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -2586,7 +2229,7 @@
       "flash": "1",
       "pub": "2026-11-18",
       "h": "a777ba660a7e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2603,7 +2246,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "450c931727a2",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -2620,7 +2263,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "5847f83b3199",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -2637,7 +2280,7 @@
       "flash": "0",
       "pub": "",
       "h": "e721cf9890ac",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2654,8 +2297,25 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "8a930ceb4407",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-08T21:03:44Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325516|2027-01-05",
+      "src": "oit_ungm",
+      "ungm": "325516",
+      "ref": "rfx_15495_ROAF",
+      "t": "Provision Of Full Day Conference Package Services for 35 participants on 28 January 2027 in Gweru",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-05",
+      "url": "https://www.ungm.org/Public/Notice/325516",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-11",
+      "h": "8f9ee6cd3951",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-322745|2027-01-08",
@@ -2671,7 +2331,7 @@
       "flash": "1",
       "pub": "2026-11-16",
       "h": "7db47820e8f9",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2688,8 +2348,25 @@
       "flash": "1",
       "pub": "2026-12-01",
       "h": "ea2c275f4c4e",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-12-02T00:53:34Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325506|2027-01-10",
+      "src": "oit_ungm",
+      "ungm": "325506",
+      "ref": "rfx_15483_HQ",
+      "t": "Call for External Collaborator - Methodological assessment for developing an ILO database of collective bargaining agreements, GOVERNANCE/LABGOV",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-10",
+      "url": "https://www.ungm.org/Public/Notice/325506",
+      "ind": "1",
+      "flash": "1",
+      "pub": "2026-12-11",
+      "h": "a1962c1e5e4d",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     },
     {
       "fp": "oit-ilo|UNGM-322215|2027-02-05",
@@ -2705,8 +2382,25 @@
       "flash": "0",
       "pub": "",
       "h": "4b1fac6a427a",
-      "last_seen": "2026-12-11T07:25:24Z",
+      "last_seen": "2026-12-12T02:02:45Z",
       "first_seen": "2026-11-22T17:53:24Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325554|2027-12-30",
+      "src": "oit_ungm",
+      "ungm": "325554",
+      "ref": "Invitation",
+      "t": "Invitation to Submit Proposals for implementation of grass root level activities under the Child Labour Platform (CLP) Programme",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-12-30",
+      "url": "https://www.ungm.org/Public/Notice/325554",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-11",
+      "h": "46e41c9f394e",
+      "last_seen": "2026-12-12T02:02:45Z",
+      "first_seen": "2026-12-12T02:02:45Z"
     }
   ]
 }
