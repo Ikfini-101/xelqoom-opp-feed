@@ -1,9 +1,9 @@
 {
-  "maj": "2026-12-17T09:07:47Z",
+  "maj": "2026-12-17T17:30:28Z",
   "sante": {
-    "oit_ungm_rss": "OK (200, 149 avis lus)"
+    "oit_ungm_rss": "OK (200, 171 avis lus)"
   },
-  "total_actifs": 135,
+  "total_actifs": 154,
   "items": [
     {
       "fp": "oit-ilo|UNGM-321369|2026-12-17",
@@ -19,7 +19,7 @@
       "flash": "0",
       "pub": "",
       "h": "f6be68e334e2",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -36,7 +36,7 @@
       "flash": "1",
       "pub": "2026-11-16",
       "h": "4d702522b74e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -53,7 +53,7 @@
       "flash": "1",
       "pub": "2026-11-20",
       "h": "5414a93faa63",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -70,7 +70,7 @@
       "flash": "1",
       "pub": "2026-11-22",
       "h": "d977219fb6f5",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -87,7 +87,7 @@
       "flash": "1",
       "pub": "2026-11-30",
       "h": "8b8a5fbc3ae8",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-30T12:47:18Z"
     },
     {
@@ -104,25 +104,8 @@
       "flash": "1",
       "pub": "2026-11-30",
       "h": "736cc22917d0",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-30T12:47:18Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324337|2026-12-17",
-      "src": "oit_ungm",
-      "ungm": "324337",
-      "ref": "UNGM-324337",
-      "t": "Provision of Fixed Line Telephone Services - Jan - Dec 2027",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-17",
-      "url": "https://www.ungm.org/Public/Notice/324337",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "979175ed5e45",
-      "last_seen": "2026-12-17T09:07:47Z",
-      "first_seen": "2026-12-02T00:53:34Z"
     },
     {
       "fp": "oit-ilo|UNGM-324360|2026-12-17",
@@ -138,7 +121,7 @@
       "flash": "0",
       "pub": "",
       "h": "a327ab81a813",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -155,7 +138,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "bf1e5ed40aee",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -172,7 +155,7 @@
       "flash": "0",
       "pub": "",
       "h": "0d34a160c402",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -189,24 +172,7 @@
       "flash": "0",
       "pub": "",
       "h": "e2e58d8d428c",
-      "last_seen": "2026-12-17T09:07:47Z",
-      "first_seen": "2026-12-04T03:48:40Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-324706|2026-12-17",
-      "src": "oit_ungm",
-      "ungm": "324706",
-      "ref": "rfx_15217_Europe",
-      "t": "The Establishment of Workplace Psychosocial Support Services, MHPSS Training and Practical Self-Care Guidance for Ukraine’s Energy Sector",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-17",
-      "url": "https://www.ungm.org/Public/Notice/324706",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-03",
-      "h": "478c1cbf0464",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-04T03:48:40Z"
     },
     {
@@ -223,7 +189,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "ddedb53ea5bf",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -240,7 +206,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "b60d12c04f62",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -257,7 +223,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "5c76ca13c718",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -274,7 +240,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "4a35728932c7",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -291,7 +257,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "7d56c98e26b3",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -308,7 +274,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "0f41103d974b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -325,7 +291,7 @@
       "flash": "0",
       "pub": "",
       "h": "4bcfbabb038f",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -342,7 +308,7 @@
       "flash": "0",
       "pub": "",
       "h": "cd2ac0fc72c7",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -359,7 +325,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "c02247a60a4a",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -376,7 +342,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "1c8e88123037",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -393,7 +359,7 @@
       "flash": "0",
       "pub": "",
       "h": "74cac3b54170",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -410,7 +376,7 @@
       "flash": "0",
       "pub": "",
       "h": "61e99d487edc",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -427,7 +393,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "264f74329292",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -444,7 +410,7 @@
       "flash": "0",
       "pub": "",
       "h": "e075e5e3e898",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -461,7 +427,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "4b82088ebae6",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -478,8 +444,25 @@
       "flash": "0",
       "pub": "",
       "h": "5223c919b4f7",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T09:07:47Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326006|2026-12-17",
+      "src": "oit_ungm",
+      "ungm": "326006",
+      "ref": "UNGM-326006",
+      "t": "RFQ/489/2026/VEB/HQ - SUPPORT/MAIL - PLANETIS - Digital Dangerous Goods Regulations Guide",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-17",
+      "url": "https://www.ungm.org/Public/Notice/326006",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "55c11ae4c03c",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-317542|2026-12-18",
@@ -495,7 +478,7 @@
       "flash": "0",
       "pub": "",
       "h": "a15ac128d708",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -512,8 +495,25 @@
       "flash": "0",
       "pub": "",
       "h": "fb365bb44955",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-324337|2026-12-18",
+      "src": "oit_ungm",
+      "ungm": "324337",
+      "ref": "UNGM-324337",
+      "t": "Provision of Fixed Line Telephone Services - Jan - Dec 2027",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-18",
+      "url": "https://www.ungm.org/Public/Notice/324337",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "9c5a73dd2f07",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-02T00:53:34Z"
     },
     {
       "fp": "oit-ilo|UNGM-324366|2026-12-18",
@@ -529,7 +529,7 @@
       "flash": "1",
       "pub": "2026-12-01",
       "h": "6862732e842f",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -546,7 +546,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "0d53b591ab99",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -563,7 +563,7 @@
       "flash": "0",
       "pub": "",
       "h": "e5d23b6ad39e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -580,7 +580,7 @@
       "flash": "0",
       "pub": "",
       "h": "5f6291fe60e0",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-04T22:16:18Z"
     },
     {
@@ -597,7 +597,7 @@
       "flash": "0",
       "pub": "",
       "h": "162690672f3f",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -614,7 +614,7 @@
       "flash": "0",
       "pub": "",
       "h": "d3ec57bb6edc",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -631,7 +631,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "a6f4e7fadb07",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -648,7 +648,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "6b7bba3ac70c",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -665,7 +665,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "205dc3dc213c",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -682,7 +682,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "d4f10405563b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -699,7 +699,7 @@
       "flash": "0",
       "pub": "",
       "h": "54834f10d503",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -716,7 +716,7 @@
       "flash": "0",
       "pub": "",
       "h": "5d43c2d0ca1e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -733,7 +733,7 @@
       "flash": "0",
       "pub": "",
       "h": "6b41b66ab222",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -750,25 +750,8 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "757ee94272a1",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325724|2026-12-18",
-      "src": "oit_ungm",
-      "ungm": "325724",
-      "ref": "UNGM-325724",
-      "t": "Request for Quotation - 7-seat car rental travelling across Central Highland provinces, from 22-DEC to 27-Dec 2026",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-18",
-      "url": "https://www.ungm.org/Public/Notice/325724",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "a38405f77670",
-      "last_seen": "2026-12-17T09:07:47Z",
-      "first_seen": "2026-12-15T15:12:39Z"
     },
     {
       "fp": "oit-ilo|UNGM-325728|2026-12-18",
@@ -784,7 +767,7 @@
       "flash": "0",
       "pub": "",
       "h": "d247e081eba0",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -801,7 +784,7 @@
       "flash": "0",
       "pub": "",
       "h": "c7e58801175b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -818,7 +801,7 @@
       "flash": "0",
       "pub": "",
       "h": "6aa4bb184bdc",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -835,7 +818,7 @@
       "flash": "0",
       "pub": "",
       "h": "3eec94af4841",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -852,8 +835,93 @@
       "flash": "0",
       "pub": "",
       "h": "9fcc4548e8a1",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T01:40:20Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325993|2026-12-18",
+      "src": "oit_ungm",
+      "ungm": "325993",
+      "ref": "UNGM-325993",
+      "t": "Rental of a Colour Multifunction Printer (Printer/Copier/Scanner) for the ILO Berlin Office, H2 2027",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-18",
+      "url": "https://www.ungm.org/Public/Notice/325993",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "e580981da77d",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326007|2026-12-18",
+      "src": "oit_ungm",
+      "ungm": "326007",
+      "ref": "UNGM-326007",
+      "t": "Procurement of Electricity Supply for ILO Karachi Office",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-18",
+      "url": "https://www.ungm.org/Public/Notice/326007",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "02e91f9fd3dc",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326019|2026-12-18",
+      "src": "oit_ungm",
+      "ungm": "326019",
+      "ref": "UNGM-326019",
+      "t": "Subscription to \"Les Cabinets Ministeriels\"",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-18",
+      "url": "https://www.ungm.org/Public/Notice/326019",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "804d634ae573",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326021|2026-12-18",
+      "src": "oit_ungm",
+      "ungm": "326021",
+      "ref": "UNGM-326021",
+      "t": "Subscription to Editions Dalloz - French Labour Law Review.",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-18",
+      "url": "https://www.ungm.org/Public/Notice/326021",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "74cb2a79d5be",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326033|2026-12-18",
+      "src": "oit_ungm",
+      "ungm": "326033",
+      "ref": "UNGM-326033",
+      "t": "Call for External Collaborator – National Expert (Brazil) for Pilot test of the Manual on Cooperative Statistics",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-18",
+      "url": "https://www.ungm.org/Public/Notice/326033",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "01bc93ee536a",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-323143|2026-12-19",
@@ -869,7 +937,7 @@
       "flash": "0",
       "pub": "",
       "h": "2e712c7a8574",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -886,7 +954,7 @@
       "flash": "0",
       "pub": "",
       "h": "790fbc2f3d57",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -903,8 +971,25 @@
       "flash": "0",
       "pub": "",
       "h": "d73f2a391ed8",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326068|2026-12-19",
+      "src": "oit_ungm",
+      "ungm": "326068",
+      "ref": "UNGM-326068",
+      "t": "WAV/414/2026/ANG/HQ – SOLICITUD AUTORIZACIÓN PIGGYBACK LTA SERVICIOS DE PERSONAL PNUD – COLOMBIA",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-19",
+      "url": "https://www.ungm.org/Public/Notice/326068",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "c324a4e2a8fd",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-324819|2026-12-20",
@@ -920,7 +1005,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "bad9c9fb4495",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -937,7 +1022,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "2d340fa2f5d9",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-10T12:43:51Z"
     },
     {
@@ -954,7 +1039,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "3f67c7f369e8",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -971,7 +1056,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "b36cbcb24f06",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -988,7 +1073,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "2be5837e8ded",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -1005,7 +1090,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "5a2f058a37fb",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1022,7 +1107,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "c506868828a1",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1039,7 +1124,7 @@
       "flash": "0",
       "pub": "",
       "h": "f209fce41346",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1056,8 +1141,25 @@
       "flash": "0",
       "pub": "",
       "h": "4bc9f294070a",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325996|2026-12-20",
+      "src": "oit_ungm",
+      "ungm": "325996",
+      "ref": "UNGM-325996",
+      "t": "Call for External Collaborator – Translation of the “How to Do Business with Respect for Children’s Right to Be Free from Child Labour: ILO–IOE Child Labour Guidance Tool for Business” from English into Russian",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-20",
+      "url": "https://www.ungm.org/Public/Notice/325996",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "19930c9a3ae3",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-323383|2026-12-21",
@@ -1073,7 +1175,7 @@
       "flash": "1",
       "pub": "2026-11-23",
       "h": "260f18e03410",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-23T23:12:29Z"
     },
     {
@@ -1090,7 +1192,7 @@
       "flash": "0",
       "pub": "",
       "h": "16dd2875001b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -1107,8 +1209,25 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "989285e12d49",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-03T01:26:40Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-324706|2026-12-21",
+      "src": "oit_ungm",
+      "ungm": "324706",
+      "ref": "rfx_15217_Europe",
+      "t": "The Establishment of Workplace Psychosocial Support Services, MHPSS Training and Practical Self-Care Guidance for Ukraine’s Energy Sector",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-21",
+      "url": "https://www.ungm.org/Public/Notice/324706",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-03",
+      "h": "e75a87dd3aff",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-04T03:48:40Z"
     },
     {
       "fp": "oit-ilo|UNGM-325103|2026-12-21",
@@ -1124,7 +1243,7 @@
       "flash": "0",
       "pub": "",
       "h": "ca8202114fc0",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1141,7 +1260,7 @@
       "flash": "0",
       "pub": "",
       "h": "32bc4cf8ebc7",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -1158,7 +1277,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "32f9f8c9a2a2",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -1175,8 +1294,25 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "c99d4c935d7b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325724|2026-12-21",
+      "src": "oit_ungm",
+      "ungm": "325724",
+      "ref": "UNGM-325724",
+      "t": "Request for Quotation - 7-seat car rental travelling across Central Highland provinces, from 22-DEC to 27-Dec 2026",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-21",
+      "url": "https://www.ungm.org/Public/Notice/325724",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "f84d28009d10",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-15T15:12:39Z"
     },
     {
       "fp": "oit-ilo|UNGM-325860|2026-12-21",
@@ -1192,8 +1328,42 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "f6b5d90f5ab7",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326032|2026-12-21",
+      "src": "oit_ungm",
+      "ungm": "326032",
+      "ref": "UNGM-326032",
+      "t": "Call for External Collaborator – National Expert (Canada) for Pilot test of the Manual on Cooperative Statistics",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-21",
+      "url": "https://www.ungm.org/Public/Notice/326032",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "177b63353cbb",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326035|2026-12-21",
+      "src": "oit_ungm",
+      "ungm": "326035",
+      "ref": "UNGM-326035",
+      "t": "Call for External Collaborator – National Expert (Bulgaria) for Pilot test of the Manual on Cooperative Statistics",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-21",
+      "url": "https://www.ungm.org/Public/Notice/326035",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "94254eab0b11",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-324938|2026-12-22",
@@ -1209,7 +1379,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "aef83a8278a4",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -1226,7 +1396,7 @@
       "flash": "1",
       "pub": "2026-12-09",
       "h": "e01edaafba44",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-09T08:58:01Z"
     },
     {
@@ -1243,7 +1413,7 @@
       "flash": "0",
       "pub": "",
       "h": "c26c95f409f6",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1260,7 +1430,7 @@
       "flash": "0",
       "pub": "",
       "h": "7889eae8ed6a",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1277,8 +1447,25 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "451c86443267",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326014|2026-12-22",
+      "src": "oit_ungm",
+      "ungm": "326014",
+      "ref": "UNGM-326014",
+      "t": "Light RFQ for the Provision of Public Water for the ILO Office in Maputo City.",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-22",
+      "url": "https://www.ungm.org/Public/Notice/326014",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "974998d06414",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-325291|2026-12-23",
@@ -1294,7 +1481,7 @@
       "flash": "0",
       "pub": "",
       "h": "c489dc352921",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-09T23:55:56Z"
     },
     {
@@ -1311,7 +1498,7 @@
       "flash": "0",
       "pub": "",
       "h": "5519a1f41f7d",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -1328,7 +1515,7 @@
       "flash": "0",
       "pub": "",
       "h": "fd640cf4b3ae",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -1345,7 +1532,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "3ec9d66e5a89",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1362,7 +1549,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "cc646b2f95f4",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1379,7 +1566,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "0010917b32e6",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T01:40:20Z"
     },
     {
@@ -1396,8 +1583,25 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "73e5907a7e31",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T01:40:20Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326020|2026-12-23",
+      "src": "oit_ungm",
+      "ungm": "326020",
+      "ref": "UNGM-326020",
+      "t": "RFQ/495/2026/ILI/EUROPE - Provision of Building and Contents Insurance",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-23",
+      "url": "https://www.ungm.org/Public/Notice/326020",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "b2e871d3b327",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-325419|2026-12-24",
@@ -1413,7 +1617,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "76eea8fc4fc2",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -1430,7 +1634,7 @@
       "flash": "0",
       "pub": "",
       "h": "c61391e3bfc7",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -1447,7 +1651,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "caabe7f60e09",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1464,8 +1668,42 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "95dbc2468e03",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326031|2026-12-24",
+      "src": "oit_ungm",
+      "ungm": "326031",
+      "ref": "UNGM-326031",
+      "t": "Sélection directe de Yango Côte d’Ivoire pour la fourniture de services de transport professionnel à la demande",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-24",
+      "url": "https://www.ungm.org/Public/Notice/326031",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "2145a2c58866",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326048|2026-12-24",
+      "src": "oit_ungm",
+      "ungm": "326048",
+      "ref": "UNGM-326048",
+      "t": "Call for External Collaborator to support the technical review and validation of the research and analytical work underpinning the global estimates of modern slavery",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2026-12-24",
+      "url": "https://www.ungm.org/Public/Notice/326048",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "4dcc1076a442",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-320514|2026-12-25",
@@ -1481,7 +1719,7 @@
       "flash": "1",
       "pub": "2026-10-30",
       "h": "000a9c1e2937",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1498,7 +1736,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "7d616c15b39d",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -1515,7 +1753,7 @@
       "flash": "0",
       "pub": "",
       "h": "e61302ab6f40",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1532,7 +1770,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "ccec335acfe0",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1549,7 +1787,7 @@
       "flash": "0",
       "pub": "",
       "h": "8f975eb4e021",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1566,7 +1804,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "b8e34a442187",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1583,7 +1821,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "f3dcaf3b3983",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -1600,7 +1838,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "9d843087739b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -1617,7 +1855,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "f0bfbf7b926e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -1634,7 +1872,7 @@
       "flash": "0",
       "pub": "",
       "h": "99b8590b99cb",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1651,7 +1889,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "9f2e225616bc",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -1668,7 +1906,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "13cc5fd5bca2",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -1685,7 +1923,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "31723d4aae0e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -1702,7 +1940,7 @@
       "flash": "0",
       "pub": "",
       "h": "54ee5ab8864e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -1719,7 +1957,7 @@
       "flash": "0",
       "pub": "",
       "h": "82f5945c7c2a",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -1736,7 +1974,7 @@
       "flash": "0",
       "pub": "",
       "h": "dd71e3f899d8",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1753,7 +1991,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "61487369ab13",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1770,7 +2008,7 @@
       "flash": "0",
       "pub": "",
       "h": "d9243964756b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -1787,7 +2025,7 @@
       "flash": "1",
       "pub": "2026-11-18",
       "h": "a777ba660a7e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1804,7 +2042,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "450c931727a2",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -1821,7 +2059,7 @@
       "flash": "0",
       "pub": "",
       "h": "f89b85cf703b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1838,7 +2076,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "5d2f5580a19b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1855,7 +2093,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "ed89a89c0c82",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1872,7 +2110,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "f9f99e7882b3",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1889,8 +2127,25 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "3dae6d9b8d7b",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326056|2027-01-03",
+      "src": "oit_ungm",
+      "ungm": "326056",
+      "ref": "rfx_15633_ROAS",
+      "t": "RFQ/493/2026/DHM/ROAS_ Interpretation, Translation, Formatting and Printing Services",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-03",
+      "url": "https://www.ungm.org/Public/Notice/326056",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-17",
+      "h": "ad5dddd5dc63",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-324775|2027-01-04",
@@ -1906,7 +2161,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "5847f83b3199",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -1923,7 +2178,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "8c871ca99945",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1940,7 +2195,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "ef33255a3eb5",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1957,7 +2212,7 @@
       "flash": "0",
       "pub": "",
       "h": "e721cf9890ac",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1974,25 +2229,8 @@
       "flash": "1",
       "pub": "2026-11-28",
       "h": "76dac4a823c2",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-28T11:14:32Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325123|2027-01-05",
-      "src": "oit_ungm",
-      "ungm": "325123",
-      "ref": "rfx_15346_HQ",
-      "t": "Call for Services - A systems analysis of the financial sector in North Macedonia and its potential to contribute to Sida strategy goals",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2027-01-05",
-      "url": "https://www.ungm.org/Public/Notice/325123",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-08",
-      "h": "8a930ceb4407",
-      "last_seen": "2026-12-17T09:07:47Z",
-      "first_seen": "2026-12-08T21:03:44Z"
     },
     {
       "fp": "oit-ilo|UNGM-325516|2027-01-05",
@@ -2008,7 +2246,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "8f9ee6cd3951",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -2025,7 +2263,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "f43d8e2cfbad",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -2042,7 +2280,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "90cd41999cb0",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -2059,7 +2297,7 @@
       "flash": "1",
       "pub": "2026-11-16",
       "h": "7db47820e8f9",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2076,7 +2314,7 @@
       "flash": "1",
       "pub": "2026-12-01",
       "h": "ea2c275f4c4e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -2093,7 +2331,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "55077df4e2f0",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-08T06:57:44Z"
     },
     {
@@ -2110,7 +2348,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "c5e396b588bc",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -2127,7 +2365,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "5faa775f1aa5",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2144,8 +2382,59 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "a1962c1e5e4d",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326042|2027-01-10",
+      "src": "oit_ungm",
+      "ungm": "326042",
+      "ref": "rfx_15465_HQ",
+      "t": "Call for External Collaborator – Lead and senior evaluator – High-Level Evaluation on NORMES Evaluation Office)",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-10",
+      "url": "https://www.ungm.org/Public/Notice/326042",
+      "ind": "1",
+      "flash": "1",
+      "pub": "2026-12-17",
+      "h": "951acc50f03d",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326050|2027-01-10",
+      "src": "oit_ungm",
+      "ungm": "326050",
+      "ref": "rfx_15606_HQ",
+      "t": "Call for External Collaborator – Technical Expert and senior evaluator – High-Level Evaluation on NORMES (Evaluation Office)",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-10",
+      "url": "https://www.ungm.org/Public/Notice/326050",
+      "ind": "1",
+      "flash": "1",
+      "pub": "2026-12-17",
+      "h": "8fc9e08eff69",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326052|2027-01-10",
+      "src": "oit_ungm",
+      "ungm": "326052",
+      "ref": "rfx_15627_HQ",
+      "t": "Call for External Collaborator – Evaluation expert- data analyst – High-Level Evaluation on NORMES (Evaluation Office)",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-10",
+      "url": "https://www.ungm.org/Public/Notice/326052",
+      "ind": "1",
+      "flash": "1",
+      "pub": "2026-12-17",
+      "h": "c334cf2ed754",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-325669|2027-01-11",
@@ -2161,7 +2450,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "4268012b177d",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -2178,7 +2467,7 @@
       "flash": "0",
       "pub": "",
       "h": "1ce31ade7e4e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -2195,8 +2484,42 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "169907118d6d",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-322215|2027-01-12",
+      "src": "oit_ungm",
+      "ungm": "322215",
+      "ref": "UNGM-322215",
+      "t": "Mr. FAYE Gabriel - removal from Geneva to Dakar",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-12",
+      "url": "https://www.ungm.org/Public/Notice/322215",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "532cc534d032",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-11-22T17:53:24Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325123|2027-01-12",
+      "src": "oit_ungm",
+      "ungm": "325123",
+      "ref": "rfx_15346_HQ",
+      "t": "Call for Services - A systems analysis of the financial sector in North Macedonia and its potential to contribute to Sida strategy goals",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-12",
+      "url": "https://www.ungm.org/Public/Notice/325123",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-08",
+      "h": "8bba18c55579",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-08T21:03:44Z"
     },
     {
       "fp": "oit-ilo|UNGM-323625|2027-01-14",
@@ -2212,8 +2535,25 @@
       "flash": "1",
       "pub": "2026-11-25",
       "h": "4d52db4e2237",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-11-25T16:37:29Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-325988|2027-01-14",
+      "src": "oit_ungm",
+      "ungm": "325988",
+      "ref": "UNGM-325988",
+      "t": "FULGA RADI Adina - removal from Geneva to Bangkok",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-14",
+      "url": "https://www.ungm.org/Public/Notice/325988",
+      "ind": "?",
+      "flash": "0",
+      "pub": "",
+      "h": "ae45a3d71c53",
+      "last_seen": "2026-12-17T17:30:28Z",
+      "first_seen": "2026-12-17T17:30:28Z"
     },
     {
       "fp": "oit-ilo|UNGM-325734|2027-01-17",
@@ -2229,7 +2569,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "235512db7046",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -2246,7 +2586,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "e95fa92f9958",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -2263,25 +2603,8 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "84cbc25cf1ef",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-16T19:14:14Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-322215|2027-02-05",
-      "src": "oit_ungm",
-      "ungm": "322215",
-      "ref": "UNGM-322215",
-      "t": "Mr. FAYE Gabriel - removal from Geneva to Dakar",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2027-02-05",
-      "url": "https://www.ungm.org/Public/Notice/322215",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "4b1fac6a427a",
-      "last_seen": "2026-12-17T09:07:47Z",
-      "first_seen": "2026-11-22T17:53:24Z"
     },
     {
       "fp": "oit-ilo|UNGM-325554|2027-12-30",
@@ -2297,7 +2620,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "46e41c9f394e",
-      "last_seen": "2026-12-17T09:07:47Z",
+      "last_seen": "2026-12-17T17:30:28Z",
       "first_seen": "2026-12-12T02:02:45Z"
     }
   ]
