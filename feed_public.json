@@ -1,333 +1,10 @@
 {
-  "maj": "2026-12-23T18:31:48Z",
+  "maj": "2026-12-24T01:03:13Z",
   "sante": {
-    "oit_ungm_rss": "OK (200, 173 avis lus)"
+    "oit_ungm_rss": "OK (200, 154 avis lus)"
   },
-  "total_actifs": 161,
+  "total_actifs": 145,
   "items": [
-    {
-      "fp": "oit-ilo|UNGM-325103|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325103",
-      "ref": "UNGM-325103",
-      "t": "Provision of International Courier and Postage Services - Jan - Dec 2027",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325103",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "31fbedd3edc2",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-08T21:03:44Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325200|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325200",
-      "ref": "rfx_15405_ROAP",
-      "t": "RFQ/CMB/2026_004/DEYIII: Materials &Tools and Equipments to support an Enhance Training Quality and Employability through New Education Pathways",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325200",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-09",
-      "h": "2b1343c25256",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-09T08:58:01Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325291|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325291",
-      "ref": "UNGM-325291",
-      "t": "RFQ/487/2026/BEH/EUROPE - Provision of Transportation Services (Kosovo)",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325291",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "c489dc352921",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-09T23:55:56Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325380|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325380",
-      "ref": "rfx_15460_ROAF",
-      "t": "RFX- REQUEST FOR INSPECTION, MAINTENANCE AND REFILLING SERVICES FOR SIX (6) EXISTING FIRE EXTINGUISHERS 2027 - 2028.",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325380",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-10",
-      "h": "d2918faedc8d",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-10T12:43:51Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325558|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325558",
-      "ref": "UNGM-325558",
-      "t": "RFQ/490/2026/WAZ/ROAS_Consultancy Services for Survey, Assessment, Design, and Tender Documentation for the Rehabilitation of Al-Bireh municipality and public services building (Akkar Governorate, Lebanon, EIIP Phase VII)",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325558",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "fd640cf4b3ae",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-12T02:02:45Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325882|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325882",
-      "ref": "rfx_15582_ROAF",
-      "t": "Dropbox Standard User License Renewal.",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325882",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-16",
-      "h": "3ec9d66e5a89",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-16T19:14:14Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325936|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325936",
-      "ref": "rfx_15593_HQ",
-      "t": "Call for External Collaborator - Statistical analysis of wages, labour market developments and minimum wage adjustment scenarios in Belize – ILO Wage Unit / Living Wage Programme",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325936",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-16",
-      "h": "cc646b2f95f4",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-16T19:14:14Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325952|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325952",
-      "ref": "rfx_15598_ROLAC",
-      "t": "Convocatoria para colaboradores externos - Evaluación Proyecto NIT en Colombia",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325952",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-16",
-      "h": "0010917b32e6",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-17T01:40:20Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-325955|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "325955",
-      "ref": "rfx_15600_ROLAC",
-      "t": "Convocatoria para colaboradores externos - Evaluación proyecto FARO en México",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/325955",
-      "ind": "1",
-      "flash": "1",
-      "pub": "2026-12-16",
-      "h": "73e5907a7e31",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-17T01:40:20Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326020|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326020",
-      "ref": "UNGM-326020",
-      "t": "RFQ/495/2026/ILI/EUROPE - Provision of Building and Contents Insurance",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326020",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "b2e871d3b327",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-17T17:30:28Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326096|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326096",
-      "ref": "UNGM-326096",
-      "t": "Assurance Flotte 2027 des voitures OIT Antananarivo",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326096",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "2b0bc9edd873",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-18T11:51:21Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326178|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326178",
-      "ref": "UNGM-326178",
-      "t": "Request For Quotation - Prepaid Airtime vouchers",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326178",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "dc9270f02e10",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-18T17:14:41Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326180|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326180",
-      "ref": "UNGM-326180",
-      "t": "WAV/431/2026/JUG/HQ_NML/ROAP Hanoi Piggyback on UNICEF's Translation and Interpretation LTA",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326180",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "6a7dc627ff30",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-18T17:14:41Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326217|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326217",
-      "ref": "rfx_15685_ROAP",
-      "t": "Provision of Cellular Internet and Calling Services",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326217",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-20",
-      "h": "79496082bfec",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-20T16:38:28Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326219|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326219",
-      "ref": "rfx_15683_ROAP",
-      "t": "Provision of Home Internet Connections",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326219",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-20",
-      "h": "f2f43fc5a10e",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-20T16:38:28Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326221|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326221",
-      "ref": "rfx_15686_ROAP",
-      "t": "Provision of VSAT Internet Services",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326221",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-20",
-      "h": "33e4cd96672c",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-20T16:38:28Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326237|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326237",
-      "ref": "UNGM-326237",
-      "t": "Hire a printing firm to print and supply BLR Amendment Matrix",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326237",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "4f7c9e51e8e2",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-21T09:57:58Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326321|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326321",
-      "ref": "rfx_15679_ROLAC",
-      "t": "Renovación del seguro multirriesgo de los equipos de la Oficina de Proyectos de la OIT en Bolivia – Gestión 2027",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326321",
-      "ind": "?",
-      "flash": "1",
-      "pub": "2026-12-21",
-      "h": "2dbfecdf203a",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-21T20:40:18Z"
-    },
-    {
-      "fp": "oit-ilo|UNGM-326494|2026-12-23",
-      "src": "oit_ungm",
-      "ungm": "326494",
-      "ref": "UNGM-326494",
-      "t": "Call for External Collaborator – Senior Social Security Actuary for assessing the impacts of a systemic pension reform in Uzbekistan, ILO DWT/CO Moscow",
-      "org": "OIT / ILO",
-      "pays": "",
-      "dl": "2026-12-23",
-      "url": "https://www.ungm.org/Public/Notice/326494",
-      "ind": "?",
-      "flash": "0",
-      "pub": "",
-      "h": "5134f0ea29f3",
-      "last_seen": "2026-12-23T18:31:48Z",
-      "first_seen": "2026-12-23T18:31:48Z"
-    },
     {
       "fp": "oit-ilo|UNGM-325419|2026-12-24",
       "src": "oit_ungm",
@@ -342,7 +19,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "76eea8fc4fc2",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -359,7 +36,7 @@
       "flash": "0",
       "pub": "",
       "h": "c61391e3bfc7",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -376,7 +53,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "caabe7f60e09",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -393,7 +70,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "95dbc2468e03",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -410,7 +87,7 @@
       "flash": "0",
       "pub": "",
       "h": "2145a2c58866",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -427,7 +104,7 @@
       "flash": "0",
       "pub": "",
       "h": "4dcc1076a442",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -444,7 +121,7 @@
       "flash": "0",
       "pub": "",
       "h": "69af2dc88eaa",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -461,7 +138,7 @@
       "flash": "0",
       "pub": "",
       "h": "bdd3da9b901f",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -478,7 +155,7 @@
       "flash": "0",
       "pub": "",
       "h": "459971f94265",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -495,7 +172,7 @@
       "flash": "0",
       "pub": "",
       "h": "74edae6c6104",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T18:31:48Z"
     },
     {
@@ -512,7 +189,7 @@
       "flash": "1",
       "pub": "2026-10-30",
       "h": "000a9c1e2937",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -529,7 +206,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "7d616c15b39d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -546,7 +223,7 @@
       "flash": "0",
       "pub": "",
       "h": "e61302ab6f40",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -563,7 +240,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "ccec335acfe0",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -580,7 +257,7 @@
       "flash": "0",
       "pub": "",
       "h": "8f975eb4e021",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -597,7 +274,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "b8e34a442187",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -614,7 +291,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "8c513552ecb2",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -631,7 +308,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "f3dcaf3b3983",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -648,7 +325,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "63dcfbcb90ec",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -665,7 +342,7 @@
       "flash": "0",
       "pub": "",
       "h": "b800d6782eec",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-20T16:38:28Z"
     },
     {
@@ -682,7 +359,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "7bbdae4bc1c4",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -699,7 +376,7 @@
       "flash": "0",
       "pub": "",
       "h": "e80fbf4963d4",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -716,7 +393,7 @@
       "flash": "0",
       "pub": "",
       "h": "02cfa0f9897b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T18:31:48Z"
     },
     {
@@ -733,7 +410,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "c4efe71c3e48",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -750,7 +427,7 @@
       "flash": "0",
       "pub": "",
       "h": "bfc341339589",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -767,7 +444,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "014383c76b2c",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -784,7 +461,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "9d843087739b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -801,7 +478,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "f0bfbf7b926e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -818,7 +495,7 @@
       "flash": "0",
       "pub": "",
       "h": "99b8590b99cb",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -835,7 +512,7 @@
       "flash": "0",
       "pub": "",
       "h": "b74d06f05280",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -852,7 +529,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "9f2e225616bc",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -869,7 +546,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "13cc5fd5bca2",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -886,7 +563,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "31723d4aae0e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T09:07:47Z"
     },
     {
@@ -903,7 +580,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "b885638b8583",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T11:51:21Z"
     },
     {
@@ -920,7 +597,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "79ae1f2b3132",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T09:57:58Z"
     },
     {
@@ -937,7 +614,7 @@
       "flash": "0",
       "pub": "",
       "h": "54ee5ab8864e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-07T18:05:55Z"
     },
     {
@@ -954,7 +631,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "5b43a098b70f",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -971,7 +648,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "b691c60ff845",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -988,7 +665,7 @@
       "flash": "0",
       "pub": "",
       "h": "82f5945c7c2a",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -1005,7 +682,7 @@
       "flash": "0",
       "pub": "",
       "h": "dd71e3f899d8",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1022,7 +699,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "61487369ab13",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1039,7 +716,7 @@
       "flash": "0",
       "pub": "",
       "h": "d9243964756b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -1056,7 +733,7 @@
       "flash": "0",
       "pub": "",
       "h": "733c06f74db6",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T21:29:13Z"
     },
     {
@@ -1073,7 +750,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "7c8e3af70824",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T09:57:58Z"
     },
     {
@@ -1090,7 +767,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "18d9bae304d8",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T09:45:07Z"
     },
     {
@@ -1107,7 +784,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "bb38479f88a1",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -1124,7 +801,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "ecdc275e020a",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1141,7 +818,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "a5eb5668a4bb",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1158,7 +835,7 @@
       "flash": "1",
       "pub": "2026-11-18",
       "h": "a777ba660a7e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1175,7 +852,7 @@
       "flash": "1",
       "pub": "2026-12-02",
       "h": "450c931727a2",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-03T01:26:40Z"
     },
     {
@@ -1192,7 +869,7 @@
       "flash": "0",
       "pub": "",
       "h": "f89b85cf703b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1209,7 +886,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "5d2f5580a19b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1226,7 +903,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "ed89a89c0c82",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1243,7 +920,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "f9f99e7882b3",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1260,7 +937,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "303410688aa5",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T03:33:14Z"
     },
     {
@@ -1277,7 +954,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "042116c8d35c",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T11:51:21Z"
     },
     {
@@ -1294,7 +971,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "66379ca5ccf3",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T11:51:21Z"
     },
     {
@@ -1311,7 +988,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "43302eba7190",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -1328,7 +1005,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "7adc665af704",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T09:45:07Z"
     },
     {
@@ -1345,7 +1022,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "c375592ff973",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1362,7 +1039,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "4dc13778a0ad",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1379,7 +1056,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "b7be10c5aaac",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -1396,7 +1073,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "3dae6d9b8d7b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1413,7 +1090,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "ad5dddd5dc63",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -1430,7 +1107,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "8ffbd5c8f4a9",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T03:33:14Z"
     },
     {
@@ -1447,7 +1124,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "d1ec421fbbda",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T03:33:14Z"
     },
     {
@@ -1464,7 +1141,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "3427b73829dd",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -1481,7 +1158,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "bfccacb9a33d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -1498,7 +1175,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "7a20a4813b6f",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -1515,7 +1192,7 @@
       "flash": "1",
       "pub": "2026-12-04",
       "h": "5847f83b3199",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-04T14:10:57Z"
     },
     {
@@ -1532,7 +1209,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "f2f1205f29b6",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -1549,7 +1226,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "8c871ca99945",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1566,7 +1243,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "ef33255a3eb5",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -1583,7 +1260,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "cad96c88c24f",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -1600,7 +1277,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "9730df32a1c7",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -1617,7 +1294,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "5c61e4b63bbe",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1634,7 +1311,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "f7afffe1864a",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1651,7 +1328,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "e2282ef8ef4b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T18:31:48Z"
     },
     {
@@ -1668,7 +1345,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "c900874bd1c9",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T18:31:48Z"
     },
     {
@@ -1685,7 +1362,7 @@
       "flash": "0",
       "pub": "",
       "h": "e721cf9890ac",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1702,7 +1379,7 @@
       "flash": "1",
       "pub": "2026-11-28",
       "h": "76dac4a823c2",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-28T11:14:32Z"
     },
     {
@@ -1719,7 +1396,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "8f9ee6cd3951",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -1736,7 +1413,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "f43d8e2cfbad",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1753,7 +1430,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "90cd41999cb0",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -1770,7 +1447,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "4aaf87bfd86d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T09:57:58Z"
     },
     {
@@ -1787,7 +1464,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "d9beafc7e8e8",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -1804,7 +1481,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "fd5f5a82afa9",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T18:31:48Z"
     },
     {
@@ -1821,7 +1498,7 @@
       "flash": "0",
       "pub": "",
       "h": "b6e8468cd8f4",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -1838,7 +1515,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "3acd04605970",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -1855,7 +1532,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "42228c498a0c",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1872,7 +1549,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "da2f32cefe74",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -1889,8 +1566,25 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "e9489bf28477",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326509|2027-01-06",
+      "src": "oit_ungm",
+      "ungm": "326509",
+      "ref": "rfx_15786_ROLAC",
+      "t": "Servicio de mensajería local, trámites y apoyo logístico para la Oficina de la OIT en La Paz (enero y febrero de 2027)",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-06",
+      "url": "https://www.ungm.org/Public/Notice/326509",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-23",
+      "h": "e79dcec96f64",
+      "last_seen": "2026-12-24T01:03:13Z",
+      "first_seen": "2026-12-24T01:03:13Z"
     },
     {
       "fp": "oit-ilo|UNGM-326201|2027-01-07",
@@ -1906,8 +1600,25 @@
       "flash": "1",
       "pub": "2026-12-19",
       "h": "186018c40882",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-19T11:20:32Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326510|2027-01-07",
+      "src": "oit_ungm",
+      "ungm": "326510",
+      "ref": "rfx_15375_ROAF",
+      "t": "THAMM+ Cairo NTF Regional WS Management Services 2-3 Feb 2027",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-07",
+      "url": "https://www.ungm.org/Public/Notice/326510",
+      "ind": "?",
+      "flash": "1",
+      "pub": "2026-12-23",
+      "h": "51772bbc2300",
+      "last_seen": "2026-12-24T01:03:13Z",
+      "first_seen": "2026-12-24T01:03:13Z"
     },
     {
       "fp": "oit-ilo|UNGM-322745|2027-01-08",
@@ -1923,7 +1634,7 @@
       "flash": "1",
       "pub": "2026-11-16",
       "h": "7db47820e8f9",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -1940,7 +1651,7 @@
       "flash": "1",
       "pub": "2026-12-01",
       "h": "ea2c275f4c4e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-02T00:53:34Z"
     },
     {
@@ -1957,7 +1668,7 @@
       "flash": "1",
       "pub": "2026-12-07",
       "h": "55077df4e2f0",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-08T06:57:44Z"
     },
     {
@@ -1974,7 +1685,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "c5e396b588bc",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -1991,7 +1702,7 @@
       "flash": "0",
       "pub": "",
       "h": "8578018ee906",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T11:51:21Z"
     },
     {
@@ -2008,7 +1719,7 @@
       "flash": "1",
       "pub": "2026-12-19",
       "h": "1d18b8d71248",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-19T16:23:06Z"
     },
     {
@@ -2025,7 +1736,7 @@
       "flash": "0",
       "pub": "",
       "h": "2530cd79b23c",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -2042,7 +1753,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "f54be9c45ecd",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -2059,7 +1770,7 @@
       "flash": "0",
       "pub": "",
       "h": "62fac5af2d80",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -2076,7 +1787,7 @@
       "flash": "1",
       "pub": "2026-12-10",
       "h": "5faa775f1aa5",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-11T07:25:24Z"
     },
     {
@@ -2093,7 +1804,7 @@
       "flash": "1",
       "pub": "2026-12-11",
       "h": "a1962c1e5e4d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-12T02:02:45Z"
     },
     {
@@ -2110,7 +1821,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "951acc50f03d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -2127,7 +1838,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "8fc9e08eff69",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -2144,7 +1855,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "c334cf2ed754",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -2161,7 +1872,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "b4ec254def25",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -2178,7 +1889,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "9129ac929f7e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -2195,7 +1906,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "b0dd23ae0423",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -2212,7 +1923,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "8cf9280af9b3",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -2229,7 +1940,7 @@
       "flash": "1",
       "pub": "2026-12-14",
       "h": "4268012b177d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-14T18:19:30Z"
     },
     {
@@ -2246,7 +1957,7 @@
       "flash": "0",
       "pub": "",
       "h": "1ce31ade7e4e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -2263,7 +1974,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "169907118d6d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -2280,7 +1991,7 @@
       "flash": "1",
       "pub": "2026-12-17",
       "h": "6b8589bff0d0",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T21:41:33Z"
     },
     {
@@ -2297,7 +2008,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "62a6489a029e",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T21:29:13Z"
     },
     {
@@ -2314,7 +2025,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "c9caabb86745",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T09:57:58Z"
     },
     {
@@ -2331,7 +2042,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "626e1732bb23",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -2348,7 +2059,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "f9084c5ab584",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T09:45:07Z"
     },
     {
@@ -2365,7 +2076,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "3ab8a683f201",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T09:45:07Z"
     },
     {
@@ -2382,7 +2093,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "f1cff9014ec6",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T00:56:56Z"
     },
     {
@@ -2399,7 +2110,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "97da01eb7573",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T18:31:48Z"
     },
     {
@@ -2416,7 +2127,7 @@
       "flash": "0",
       "pub": "",
       "h": "532cc534d032",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-22T17:53:24Z"
     },
     {
@@ -2433,7 +2144,7 @@
       "flash": "1",
       "pub": "2026-12-08",
       "h": "8bba18c55579",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-08T21:03:44Z"
     },
     {
@@ -2450,7 +2161,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "6f0f9e1a78c8",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T18:37:14Z"
     },
     {
@@ -2467,7 +2178,7 @@
       "flash": "1",
       "pub": "2026-11-25",
       "h": "4d52db4e2237",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-11-25T16:37:29Z"
     },
     {
@@ -2484,7 +2195,7 @@
       "flash": "0",
       "pub": "",
       "h": "ae45a3d71c53",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-17T17:30:28Z"
     },
     {
@@ -2501,7 +2212,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "5cafd4a2f485",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T11:51:21Z"
     },
     {
@@ -2518,7 +2229,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "d7bca01b5f96",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -2535,7 +2246,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "8c039716d204",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T09:27:37Z"
     },
     {
@@ -2552,7 +2263,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "4079b83f1f6d",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -2569,7 +2280,7 @@
       "flash": "1",
       "pub": "2026-12-15",
       "h": "235512db7046",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-15T15:12:39Z"
     },
     {
@@ -2586,8 +2297,25 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "437708b7531b",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
+    },
+    {
+      "fp": "oit-ilo|UNGM-326513|2027-01-20",
+      "src": "oit_ungm",
+      "ungm": "326513",
+      "ref": "ILO/LBN/IA/2027/001",
+      "t": "Call for Proposals – Implementation Agreement for the Subsidized Work Permits and Procedural Support in the Bakery Sector in Lebanon",
+      "org": "OIT / ILO",
+      "pays": "",
+      "dl": "2027-01-20",
+      "url": "https://www.ungm.org/Public/Notice/326513",
+      "ind": "?",
+      "flash": "0",
+      "pub": "2026-12-24",
+      "h": "c426097411eb",
+      "last_seen": "2026-12-24T01:03:13Z",
+      "first_seen": "2026-12-24T01:03:13Z"
     },
     {
       "fp": "oit-ilo|UNGM-326268|2027-01-21",
@@ -2603,7 +2331,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "1f7cbd85ddc7",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -2620,7 +2348,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "e95fa92f9958",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T08:18:23Z"
     },
     {
@@ -2637,7 +2365,7 @@
       "flash": "1",
       "pub": "2026-12-18",
       "h": "995834458d19",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     },
     {
@@ -2654,7 +2382,7 @@
       "flash": "1",
       "pub": "2026-12-22",
       "h": "f88f49424a7f",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-22T09:45:07Z"
     },
     {
@@ -2671,7 +2399,7 @@
       "flash": "1",
       "pub": "2026-12-21",
       "h": "b17676c697f1",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-21T20:40:18Z"
     },
     {
@@ -2688,7 +2416,7 @@
       "flash": "1",
       "pub": "2026-12-16",
       "h": "84cbc25cf1ef",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-16T19:14:14Z"
     },
     {
@@ -2705,7 +2433,7 @@
       "flash": "1",
       "pub": "2026-12-23",
       "h": "440889e88ad9",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-23T18:31:48Z"
     },
     {
@@ -2722,7 +2450,7 @@
       "flash": "0",
       "pub": "",
       "h": "81e510cf0f1f",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T11:51:21Z"
     },
     {
@@ -2739,7 +2467,7 @@
       "flash": "0",
       "pub": "",
       "h": "91d80a3ac2ad",
-      "last_seen": "2026-12-23T18:31:48Z",
+      "last_seen": "2026-12-24T01:03:13Z",
       "first_seen": "2026-12-18T17:14:41Z"
     }
   ]
